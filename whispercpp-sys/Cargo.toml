@@ -57,7 +57,7 @@ cmake   = "0.1"
 # `bindgen` generates Rust FFI for whisper.h + the shim
 # header. Output lands in `OUT_DIR/generated.rs` so the
 # source tree stays read-only for cargo vendor / Nix builds.
-bindgen = "0.72"
+bindgen = "0.73"
 # `cc` compiles `whispercpp_shim.cpp` into a tiny static lib
 # that catches C++ exceptions before they unwind across the
 # `extern "C"` boundary into Rust.
